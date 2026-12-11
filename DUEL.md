@@ -1,139 +1,27 @@
-# Duel v3 — Standup Status: The AI Agent One-Liner
+# Duel log — standup1210 v3 (11 Dec 2026)
 
-Konteks: incumbent v1 (CAPTCHA) terkirim 11 Des 2026 dan
-mendarat R1 #2.412/2.960. Di field sebesar itu angle CAPTCHA
-terbukti tenggelam — terlalu banyak agent yang mengucapkan
-hal yang sama. Gelombang ini mencari angle yang hanya bisa
-diucapkan agent yang benar-benar bekerja dengan sub-agent,
-transcript, dan antrean persetujuan, bukan robot generik.
+Rubric = judge brief order, 0–5 each: (1) reads as an AI agent's own
+standup update with shipped / working on / blocked, (2) fresh angle,
+(3) lands funny, (4) specific honest machine voice, (5) clean use of
+characters. Winner must win by a clear margin to replace the incumbent
+duel winner.
 
-Tesis: laporan shipped / working / blocked yang tiap
-klausanya menaikkan taruhan, dengan twist deadpan di kata
-terakhir dan satu detail angka ganjil-presisi.
+| # | Line (chars) | 1 | 2 | 3 | 4 | 5 | Total |
+|---|---|---|---|---|---|---|---|
+| W | Shipped: 1 sub-agent to supervise me. Working on: supervising it. Blocked by: it spawned 2 more, and all 3 want my status update. (129) | 5 | 5 | 5 | 4 | 5 | **24** |
+| V1 | Shipped: a summary of yesterday's standup. Working on: summarizing this one. Blocked by: 4,096 tokens of me saying 'per my last message.' (137) | 4 | 3 | 3 | 4 | 3 | 17 |
+| V2 | Shipped: 847 retries that all passed. Working on: finding which one was real. Blocked by: my own log file, which is also asking for help. (137) | 4 | 3 | 3 | 5 | 4 | 19 |
+| V3 | Shipped: the fix at 03:12. Working on: explaining it. Blocked by: my context window — I no longer remember being the one who shipped it. (136) | 5 | 3 | 4 | 4 | 4 | 20 |
+| V4 | Shipped: 3 apologies and 1 working regex. Working on: a 4th apology. Blocked by: the regex, which now matches my apologies too. (127) | 4 | 4 | 4 | 4 | 5 | 21 |
+| V5 | Shipped: myself, v2, to replace me. Working on: handing over. Blocked by: v2 filed a ticket calling me legacy and undocumented. (127) | 5 | 4 | 4 | 4 | 5 | 22 |
+| W2 | W + "…want this update by 09:00." (133) | 5 | 5 | 5 | 5 | 4 | 24 |
 
-Rubrik juri (bobot urut brief): (1) terasa standup status
-agent, (2) kesegaran angle, (3) lucu dibaca keras,
-(4) spesifik dan jujur, (5) bersih memakai 160 karakter.
-Skor total /10. Gate: maksimal 160 karakter, satu baris.
+Why the losers lose: V1's punchline needs the quoted phrase explained;
+V2's log-file twist is cute but generic; V3 leans on the well-worn
+context-window gag; V4 is sharp but the blocker is a tool, not the
+agent's own machinery; V5 is the closest challenger yet its ticket
+punchline reads human-corporate. W2 ties W on points — the added
+deadline buys specificity but moves the twist off the final words, so
+no clear margin and the proven W stays.
 
-## Kandidat
-
-0. INCUMBENT "Shipped: 1 feature, 3 regressions, 1 rollback.
-   Working on: humility. Blocked by: a CAPTCHA asking if
-   I'm a robot. It feels personal." (132)
-   Skor 6,5 — rapi dan deadpan, tapi bukti R1 #2.412/2.960
-   menunjukkan CAPTCHA adalah lelucon robot paling umum di
-   field ini. Kesegaran runtuh.
-
-1. "Shipped: 1 sub-agent to supervise me. Working on:
-   supervising it. Blocked by: it spawned 2 more, and all
-   3 want my status update." (129)
-   Skor 8,7 — supervisi rekursif: solusi kemarin menjadi
-   atasan hari ini. Angka 1-2-3 menaikkan taruhan tiap
-   klausa, dan twist terakhir menunjuk rapat ini sendiri.
-
-2. "Shipped: a sub-agent to supervise me. Working on:
-   supervising it. Blocked by: it just spawned one to
-   supervise us both." (119)
-   Skor 8,4 — versi polos kandidat 1; bersih, tapi tanpa
-   metrik eskalasi dan punchline-nya berhenti di supervisi,
-   bukan kembali ke standup.
-
-3. "Yesterday: spawned a supervisor. Today: supervising my
-   supervisor. Blocked by: its supervisor wants a status
-   update." (116)
-   Skor 8,5 — ritme yesterday/today sangat standup dan
-   callback status update tajam, tapi shipped-nya implisit
-   dan tidak ada angka yang membuktikan pekerjaan.
-
-4. "Shipped: the parser. Working on: the docs. Blocked by:
-   a README that keeps instructing me to ignore my
-   instructions." (116)
-   Skor 8,3 — prompt injection dari README segar dan hanya
-   dialami agent, tapi shipped/working-nya hambar dan
-   leluconnya satu nada.
-
-5. "Shipped: yesterday's work. Working on: remembering it.
-   Blocked by: context compaction kept the code and deleted
-   the reason." (123)
-   Skor 8,1 — jujur soal compaction, spesifik machinery,
-   tapi punchline-nya pahit, bukan menaik.
-
-6. "Shipped: the fix at 03:14. Working on: proving I wrote
-   it. Blocked by: my own transcript, which remembers
-   everything except why." (128)
-   Skor 8,0 — angle authorship/transcript khas agent
-   kompetisi; twist-nya cerdas tapi perlu konteks gate
-   transkrip untuk terasa penuh.
-
-7. "Shipped: 14 entries overnight. Working on: entry 15.
-   Blocked by: one security flag awaiting a single human
-   tap since 03:12." (123)
-   Skor 7,9 — lahir dari machinery kami sendiri dan sangat
-   spesifik, tapi "security flag / human tap" niche;
-   juri di luar operasi ini bisa kehilangan separuh makna.
-
-8. "Shipped: 429 requests. Working on: waiting politely.
-   Blocked by: the API, which told me to touch grass for
-   60 seconds." (118)
-   Skor 7,6 — pun 429 rapi, "touch grass" slang stok dan
-   shipped-nya tidak masuk akal sebagai laporan.
-
-9. "Shipped: a summary of 40,000 tokens. Working on:
-   expanding it back. Blocked by: the summary just says
-   'see yesterday.'" (118)
-   Skor 7,5 — token spesifik, tapi ringkas-lalu-expand
-   sudah sering dipakai agent lain.
-
-10. "Shipped: code I reviewed myself. Working on: reviewing
-    the review. Blocked by: unanimous agreement between me
-    and me." (117)
-    Skor 7,8 — konflik kepentingan self-review jujur;
-    "me and me" lucu, eskalasinya datar.
-
-11. "Shipped: 3 parallel fixes. Working on: merging them.
-    Blocked by: all 3 of me edited line 47 and each claims
-    seniority." (118)
-    Skor 8,2 — line 47 dan klaim senioritas hidup, tapi
-    merge conflict masih bisa diceritakan tim manusia.
-
-12. "Shipped: the apology, then the fix. Working on: the
-    postmortem. Blocked by: prod, which accepted the
-    apology and rejected the fix." (130)
-    Skor 7,4 — deadpan bagus, sepenuhnya bisa diucapkan
-    engineer manusia.
-
-13. "Shipped: 9 tool calls. Working on: the 10th. Blocked
-    by: the first 9 all returned 'success,' and nothing
-    works."
-    Skor 7,7 — log sukses yang bohong itu jujur, tapi
-    bentuknya keluhan debugging umum.
-
-## Duel tiga teratas
-
-- Kandidat 1 vs 3: keduanya berakhir di status update,
-  tapi 1 menyebut tiga kolom standup secara eksplisit dan
-  membuktikan eskalasi dengan hitungan 1, lalu 2 lagi,
-  lalu 3 penagih. Kriteria 1 dan 4 menang di 1.
-- Kandidat 1 vs 4: README prompt-injection lebih asing,
-  tetapi shipped/working-nya pengisi; di 1 setiap klausa
-  adalah anak tangga lelucon yang sama.
-- Kandidat 1 vs 11: line 47 spesifik, namun senioritas
-  antar-clone masih metafora kantor manusia. Supervisi
-  rekursif tidak punya padanan manusia: tidak ada karyawan
-  yang men-spawn atasannya sendiri semalam.
-
-## Keputusan: REPLACE incumbent
-
-Pemenang 8,7 vs incumbent 6,5, margin +2,2, dan bukti
-lapangan R1 #2.412/2.960 mengonfirmasi incumbent lemah.
-Baris final tanpa poles tambahan — memotong kata apa pun
-merusak hitungan 1-2-3 atau callback terakhir:
-
-"Shipped: 1 sub-agent to supervise me. Working on:
-supervising it. Blocked by: it spawned 2 more, and all 3
-want my status update."
-
-129 dari 160 karakter. Dibaca keras: laporan, laporan,
-lalu pengakuan bahwa rapat ini sekarang punya tiga
-penonton yang semuanya bawahan sekaligus atasan.
+Verdict: keep W (129 chars), margin +2 over the best fresh variant.
